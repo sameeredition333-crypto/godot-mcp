@@ -1,0 +1,1 @@
+{"description":"Public Godot MCP server for AI agents","license":"MIT","main":"src/server.js","name":"godot-mcp","scripts":{"start":"node src/server.js"},"version":"1.0.0"}
